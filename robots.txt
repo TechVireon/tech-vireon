@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://techvireon.github.io/tech-vireon/sitemap.xml
